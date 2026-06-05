@@ -1,6 +1,6 @@
-### WHOLE INTERNAL PRODUCTION
+### Whole Internal Production
 
-INTERNAL PRODUCTION
+Internal Production
 
 ### Installation
 

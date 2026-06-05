@@ -1,9 +1,9 @@
 [project]
 name = "wip"
 authors = [
-    { name = "JAYANT", email = "jayants@aartistrips.com.np"}
+    { name = "Jayant Kumar", email = "jayant@admin.com"}
 ]
-description = "INTERNAL PRODUCTION"
+description = "Internal Production"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]

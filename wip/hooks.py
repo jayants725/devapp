@@ -1,8 +1,8 @@
 app_name = "wip"
-app_title = "WHOLE INTERNAL PRODUCTION"
-app_publisher = "JAYANT"
-app_description = "INTERNAL PRODUCTION"
-app_email = "jayants@aartistrips.com.np"
+app_title = "Whole Internal Production"
+app_publisher = "Jayant Kumar"
+app_description = "Internal Production"
+app_email = "jayant@admin.com"
 app_license = "mit"
 
 # Apps
@@ -15,7 +15,7 @@ app_license = "mit"
 # 	{
 # 		"name": "wip",
 # 		"logo": "/assets/wip/logo.png",
-# 		"title": "WHOLE INTERNAL PRODUCTION",
+# 		"title": "Whole Internal Production",
 # 		"route": "/wip",
 # 		"has_permission": "wip.api.permission.has_app_permission"
 # 	}
